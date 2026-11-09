@@ -208,6 +208,4 @@ preparar la descripción.
 
 ## Proyecto y equipo
 
-Vialtros es un proyecto académico de gestión de rutas. Consulta el
-[repositorio en GitHub](https://github.com/Vialtros-ORG/Vialtros) y el
-[tablero de Trello](https://trello.com/b/Uu3eBPav/vialtros).
+Vialtros es un proyecto académico de gestión de rutas. Consulta el [Tableros y seguimiento](https://github.com/Vialtros-ORG/Vialtros/wiki/Tableros-y-seguimiento): GitHub Projects para tareas técnicas y Trello para historias/sprints.
