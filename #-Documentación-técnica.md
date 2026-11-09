@@ -1,31 +1,17 @@
+# Documentación técnica
 
-Guías de referencia para desarrollar, ejecutar y mantener Vialtros. El
-[README principal](../README.md) es el punto de entrada para una primera
-instalación; esta página organiza el detalle técnico sin repetir esos pasos.
+La documentación completa se mantiene en el repositorio junto al código. Esta página sirve como índice para encontrar la fuente vigente.
 
-## Arquitectura y aplicación
+- [README e inicio rápido](https://github.com/Vialtros-ORG/Vialtros/blob/Develop/README.md)
+- [Arquitectura](https://github.com/Vialtros-ORG/Vialtros/blob/Develop/docs/arquitectura.md)
+- [API REST y WebSocket](https://github.com/Vialtros-ORG/Vialtros/blob/Develop/docs/api.md)
+- [Modelos de datos](https://github.com/Vialtros-ORG/Vialtros/blob/Develop/docs/modelos.md)
+- [Frontend](https://github.com/Vialtros-ORG/Vialtros/blob/Develop/docs/frontend.md)
+- [Mapas y cálculo de rutas](https://github.com/Vialtros-ORG/Vialtros/blob/Develop/docs/maps.md)
+- [Variables de entorno](https://github.com/Vialtros-ORG/Vialtros/blob/Develop/docs/variables-entorno.md)
+- [Docker Compose](https://github.com/Vialtros-ORG/Vialtros/blob/Develop/docs/docker-compose.md)
+- [Despliegue](https://github.com/Vialtros-ORG/Vialtros/blob/Develop/docs/despliegue.md)
+- [Validaciones de CI](https://github.com/Vialtros-ORG/Vialtros/blob/Develop/docs/ci-checks.md)
+- [Guía de contribución](https://github.com/Vialtros-ORG/Vialtros/blob/Develop/CONTRIBUTING.md)
 
-| Documento | Contenido |
-| --- | --- |
-| [Arquitectura](arquitectura.md) | Componentes, responsabilidades, comunicación y diagramas Mermaid |
-| [Frontend](frontend.md) | Estructura, páginas, componentes y servicios React |
-| [API](api.md) | Endpoints REST, autenticación y WebSocket |
-| [Modelos de datos](modelos.md) | Entidades, relaciones y persistencia |
-| [Mapas y rutas](mapas.md) | Google Maps, Google Routes, Mapbox y variables de configuración |
-
-## Ejecución y operación
-
-| Documento | Contenido |
-| --- | --- |
-| [Docker Compose](docker-compose.md) | Servicios, puertos, variables y comandos de operación |
-| [Variables de entorno](variables-entorno.md) | Configuración de Compose y desarrollo sin Docker |
-| [Despliegue](despliegue.md) | Modos soportados y workflows disponibles |
-| [Docker del backend](docker-backend.md) | Imagen, entrypoint, migraciones y comprobaciones |
-| [Checks de CI](ci-checks.md) | Workflows y validaciones automáticas |
-| [SonarQube](sonarqube.md) | Configuración e integración de análisis estático |
-
-## Contribuir
-
-Consulta la [guía de contribución](../CONTRIBUTING.md) para ramas, commits,
-Pull Requests y validación local. Las guías deben mantenerse alineadas con los
-archivos de configuración y workflows del repositorio.
+Edita la documentación técnica en esos archivos y usa la Wiki para la orientación del equipo, la demo y los enlaces de navegación.
