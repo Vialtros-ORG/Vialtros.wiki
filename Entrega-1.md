@@ -412,6 +412,18 @@ La asignación de roles sigue la distribución indicada por el equipo. Patrick y
 
 **Squads:** Debug = Patrick + Estefani; Dev = Sofia + Luduy. Patrick y Estefani tienen las mismas funciones: ambos integran el squad Debug, realizan depuración, QA, revisión de PR y apoyo DevOps, y comparten la definición de estrategia de trabajo, priorización de tickets y metodología. Sofia y Luduy comparten el rol Dev; la responsabilidad específica de los Dockerfiles se distribuye por servicio: frontend para Sofia y backend para Luduy. Estas funciones son responsabilidades del equipo, no servicios de Docker. Vincular tareas, responsables, estado y evidencia al [tablero del proyecto](https://github.com/orgs/Vialtros-ORG/projects/1).
 
+### 7.1 Metodología de trabajo
+
+El equipo aplicó una metodología híbrida que combina Scrum, Kanban para gestionar los tickets y prácticas DevOps. La combinación permitió organizar el trabajo en iteraciones, mantener visible el avance de cada tarea y automatizar la integración y las verificaciones técnicas.
+
+| Enfoque | Cómo se aplicó | Por qué se combinó |
+|---|---|---|
+| Scrum | Organización del desarrollo por sprints, con planificación y revisión de los avances. | Da un ritmo de trabajo y objetivos por iteración para entregar funcionalidades de forma incremental. |
+| Kanban | Seguimiento visual de tickets por estado en el tablero: backlog, pendiente/listo, en curso, revisión y completado, según las columnas disponibles. | Muestra quién está trabajando en cada tarea, qué sigue y dónde hay bloqueos; facilita priorizar y evitar que el trabajo quede invisible. |
+| DevOps | Dockerfiles y Docker Compose para ejecutar frontend, backend y base de datos de forma reproducible; Pull Requests y CI para integrar cambios y validar build, pruebas y configuración. | Acerca desarrollo, integración y operación: permite detectar incompatibilidades antes de integrar, repetir el entorno y entregar cambios con más consistencia. |
+
+Scrum organizó el ciclo de trabajo; Kanban dio visibilidad al flujo diario de tickets; DevOps apoyó la integración continua y la reproducibilidad del sistema contenerizado. No son procesos excluyentes: se complementan para coordinar el equipo y reducir sorpresas al integrar frontend, backend y base de datos.
+
 ## 8. Flujo Git, commits y Pull Request
 
 ~~~mermaid
