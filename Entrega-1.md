@@ -401,16 +401,16 @@ Las variables REACT_APP_* forman parte del bundle y son visibles en el navegador
 
 ## 7. Organización del equipo
 
-La asignación de roles y responsabilidades de esta sección sigue la distribución indicada por el equipo. La consulta del tablero público no mostró resultados al filtrar por “Dockerfile” o “docker”, así que los responsables de los Dockerfiles se consignan según la información proporcionada por el equipo.
+La asignación de roles sigue la distribución indicada por el equipo. Patrick y Estefani tienen los mismos roles y responsabilidades porque realizaron el mismo trabajo. La consulta del tablero público no mostró resultados al filtrar por “Dockerfile” o “docker”; las asignaciones de los Dockerfiles se consignan según la información proporcionada por el equipo.
 
 | Persona | Rol / squad | Responsabilidad en Entrega 1 |
 |---|---|---|
-| Patrick | Debug · estrategia, tickets y metodología | Integra el squad Debug con Estefani. Define con Estefani las estrategias de trabajo, priorización de tickets y metodología. |
-| Estefani | Debug · QA, review y DevOps · estrategia, tickets y metodología | Integra el squad Debug con Patrick. Comparte con Patrick la definición de estrategias, tickets y metodología; realiza QA, revisión de PR y apoyo DevOps. |
+| Patrick | Debug · QA · review de Pull Requests · apoyo DevOps · estrategia, tickets y metodología | Integra el squad Debug en dupla con la otra persona; realiza depuración, QA, revisión de PR y apoyo DevOps. Comparte la definición de estrategia, priorización de tickets y metodología. |
+| Estefani | Debug · QA · review de Pull Requests · apoyo DevOps · estrategia, tickets y metodología | Integra el squad Debug en dupla con la otra persona; realiza depuración, QA, revisión de PR y apoyo DevOps. Comparte la definición de estrategia, priorización de tickets y metodología. |
 | Sofia | Dev | Integra el squad Dev con Luduy y creó el Dockerfile del frontend. |
 | Luduy | Dev | Integra el squad Dev con Sofia y creó el Dockerfile del backend. |
 
-**Squads:** Debug = Patrick + Estefani; Dev = Sofia + Luduy. Patrick y Estefani comparten las funciones de Debug y la definición de estrategia de trabajo, tickets y metodología. Sofia y Luduy comparten el rol de Dev; la responsabilidad específica de los Dockerfiles se distribuye por servicio: frontend para Sofia y backend para Luduy. QA, review, DevOps y Scrum son funciones del equipo, no servicios de Docker. Vincular tareas, responsables, estado y evidencia al [tablero del proyecto](https://github.com/orgs/Vialtros-ORG/projects/1).
+**Squads:** Debug = Patrick + Estefani; Dev = Sofia + Luduy. Patrick y Estefani tienen las mismas funciones: ambos integran el squad Debug, realizan depuración, QA, revisión de PR y apoyo DevOps, y comparten la definición de estrategia de trabajo, priorización de tickets y metodología. Sofia y Luduy comparten el rol Dev; la responsabilidad específica de los Dockerfiles se distribuye por servicio: frontend para Sofia y backend para Luduy. Estas funciones son responsabilidades del equipo, no servicios de Docker. Vincular tareas, responsables, estado y evidencia al [tablero del proyecto](https://github.com/orgs/Vialtros-ORG/projects/1).
 
 ## 8. Flujo Git, commits y Pull Request
 
